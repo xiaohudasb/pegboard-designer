@@ -1,0 +1,13 @@
+{
+  "name": "wide_basket_240x100x110",
+  "type": "basket",
+  "width": 240,
+  "depth": 100,
+  "height": 110,
+  "side_h": 60,
+  "front_h": 50,
+  "notch_w": 0,
+  "hooks": [-114, -76, -38, 0, 38, 76, 114],
+  "rows": 2,
+  "row_gap": 76
+}

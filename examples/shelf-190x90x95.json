@@ -1,0 +1,14 @@
+{
+  "name": "my_shelf_190x90x95",
+  "type": "shelf",
+  "width": 190,
+  "depth": 90,
+  "height": 95,
+  "side_h": 16,
+  "front_h": 10,
+  "notch_w": 56,
+  "notch_h": 4,
+  "hooks": [-76, 0, 76],
+  "rows": 2,
+  "row_gap": 38
+}

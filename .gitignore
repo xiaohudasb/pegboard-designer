@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+output/
+_test_out/
+.spec-workflow/
+.DS_Store
+Thumbs.db
+*.egg-info/

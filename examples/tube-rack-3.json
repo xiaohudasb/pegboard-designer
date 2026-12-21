@@ -1,0 +1,11 @@
+{
+  "name": "my_tube_rack_3",
+  "type": "tube-rack",
+  "width": 120,
+  "height": 110,
+  "tube_h": 80,
+  "tubes": [[-30, 10], [0, 12], [30, 16]],
+  "hooks": [-38, 38],
+  "rows": 2,
+  "row_gap": 76
+}
